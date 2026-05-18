@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "http://node2.lunes.host:3091/$1"
+    }
+  ]
+}
